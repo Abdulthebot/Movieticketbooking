@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MovieTicket Booking</title>
+</head>
+<body>
+<h1>Welcome to MovieTicket Booking!</h1>
+<h2>Available Movies:</h2>
+<ul>
+    {% for movie in movies %}
+    <li>{{ movie.title }} | {{ movie.genre }} | <a href="/api/book/{{ movie.id }}/">Book Now</a></li>
+    {% empty %}
+    <li>No movies available.</li>
+    {% endfor %}
+</ul>
+<p>Test API at <a href="/swagger/">Swagger</a></p>
+</body>
+</html>
